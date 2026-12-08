@@ -1,4 +1,4 @@
-FROM grafana/grafana:11.6.0-alpine
+FROM grafana/grafana:11.6.16
 
 COPY provisioning/ /etc/grafana/provisioning/
 COPY dashboards/ /var/lib/grafana/dashboards/

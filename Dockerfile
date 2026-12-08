@@ -1,7 +1,7 @@
 # Stateless Grafana on Vercel Container Runtime
 # Metadata (users, UI-edited dashboards, sessions) is stored in Neon PostgreSQL (grafana_meta).
 # Business data source (neondb) and initial dashboards are provisioned via YAML/JSON.
-FROM grafana/grafana:11.6.0-alpine
+FROM grafana/grafana:11.6.16
 
 COPY provisioning/ /etc/grafana/provisioning/
 COPY dashboards/ /var/lib/grafana/dashboards/
