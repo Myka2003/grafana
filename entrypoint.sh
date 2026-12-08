@@ -19,10 +19,9 @@ fi
 # Remote cache & sessions stored in PostgreSQL (no Redis required)
 export GF_REMOTE_CACHE_TYPE="${GF_REMOTE_CACHE_TYPE:-database}"
 
-# Streamlined personal UI: land directly on the Douban dashboard, Chinese UI, hide unused enterprise/ops menus
+# Streamlined personal UI: land on generic Lifelog Overview home, Chinese UI, hide unused enterprise/ops menus
 export GF_USERS_DEFAULT_LANGUAGE="${GF_USERS_DEFAULT_LANGUAGE:-zh-Hans}"
-export GF_USERS_HOME_PAGE="${GF_USERS_HOME_PAGE:-/d/douban-film-2026/douban-film-2026}"
-export GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH="${GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH:-/var/lib/grafana/dashboards/douban-film-2026.json}"
+export GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH="${GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH:-/var/lib/grafana/dashboards/lifelog-home.json}"
 export GF_NEWS_NEWS_FEED_ENABLED="${GF_NEWS_NEWS_FEED_ENABLED:-false}"
 export GF_HELP_ENABLED="${GF_HELP_ENABLED:-false}"
 export GF_UNIFIED_ALERTING_ENABLED="${GF_UNIFIED_ALERTING_ENABLED:-false}"
