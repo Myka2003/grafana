@@ -1,5 +1,7 @@
 {
-  "annotations": { "list": [] },
+  "annotations": {
+    "list": []
+  },
   "editable": true,
   "fiscalYearStartMonth": 0,
   "graphTooltip": 0,
@@ -7,30 +9,54 @@
   "links": [],
   "panels": [
     {
-      "datasource": { "type": "postgres", "uid": "neon-lifelog" },
+      "datasource": {
+        "type": "postgres",
+        "uid": "neon-lifelog"
+      },
       "fieldConfig": {
         "defaults": {
-          "color": { "mode": "thresholds" },
+          "color": {
+            "mode": "thresholds"
+          },
           "thresholds": {
             "mode": "absolute",
-            "steps": [{ "color": "green", "value": null }]
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              }
+            ]
           }
         },
         "overrides": []
       },
-      "gridPos": { "h": 4, "w": 6, "x": 0, "y": 0 },
+      "gridPos": {
+        "h": 4,
+        "w": 6,
+        "x": 0,
+        "y": 0
+      },
       "id": 1,
       "options": {
         "colorMode": "value",
         "graphMode": "none",
         "justifyMode": "center",
         "orientation": "auto",
-        "reduceOptions": { "calcs": ["lastNotNull"], "fields": "", "values": false },
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "",
+          "values": false
+        },
         "textMode": "auto"
       },
       "targets": [
         {
-          "datasource": { "type": "postgres", "uid": "neon-lifelog" },
+          "datasource": {
+            "type": "postgres",
+            "uid": "neon-lifelog"
+          },
           "editorMode": "code",
           "format": "table",
           "rawQuery": true,
@@ -42,32 +68,56 @@
       "type": "stat"
     },
     {
-      "datasource": { "type": "postgres", "uid": "neon-lifelog" },
+      "datasource": {
+        "type": "postgres",
+        "uid": "neon-lifelog"
+      },
       "fieldConfig": {
         "defaults": {
           "decimals": 2,
           "unit": "none",
-          "color": { "mode": "thresholds" },
+          "color": {
+            "mode": "thresholds"
+          },
           "thresholds": {
             "mode": "absolute",
-            "steps": [{ "color": "blue", "value": null }]
+            "steps": [
+              {
+                "color": "blue",
+                "value": null
+              }
+            ]
           }
         },
         "overrides": []
       },
-      "gridPos": { "h": 4, "w": 6, "x": 6, "y": 0 },
+      "gridPos": {
+        "h": 4,
+        "w": 6,
+        "x": 6,
+        "y": 0
+      },
       "id": 2,
       "options": {
         "colorMode": "value",
         "graphMode": "none",
         "justifyMode": "center",
         "orientation": "auto",
-        "reduceOptions": { "calcs": ["lastNotNull"], "fields": "", "values": false },
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "",
+          "values": false
+        },
         "textMode": "auto"
       },
       "targets": [
         {
-          "datasource": { "type": "postgres", "uid": "neon-lifelog" },
+          "datasource": {
+            "type": "postgres",
+            "uid": "neon-lifelog"
+          },
           "editorMode": "code",
           "format": "table",
           "rawQuery": true,
@@ -79,30 +129,54 @@
       "type": "stat"
     },
     {
-      "datasource": { "type": "postgres", "uid": "neon-lifelog" },
+      "datasource": {
+        "type": "postgres",
+        "uid": "neon-lifelog"
+      },
       "fieldConfig": {
         "defaults": {
-          "color": { "mode": "thresholds" },
+          "color": {
+            "mode": "thresholds"
+          },
           "thresholds": {
             "mode": "absolute",
-            "steps": [{ "color": "purple", "value": null }]
+            "steps": [
+              {
+                "color": "purple",
+                "value": null
+              }
+            ]
           }
         },
         "overrides": []
       },
-      "gridPos": { "h": 4, "w": 6, "x": 12, "y": 0 },
+      "gridPos": {
+        "h": 4,
+        "w": 6,
+        "x": 12,
+        "y": 0
+      },
       "id": 3,
       "options": {
         "colorMode": "value",
         "graphMode": "none",
         "justifyMode": "center",
         "orientation": "auto",
-        "reduceOptions": { "calcs": ["lastNotNull"], "fields": "", "values": false },
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "",
+          "values": false
+        },
         "textMode": "auto"
       },
       "targets": [
         {
-          "datasource": { "type": "postgres", "uid": "neon-lifelog" },
+          "datasource": {
+            "type": "postgres",
+            "uid": "neon-lifelog"
+          },
           "editorMode": "code",
           "format": "table",
           "rawQuery": true,
@@ -114,30 +188,54 @@
       "type": "stat"
     },
     {
-      "datasource": { "type": "postgres", "uid": "neon-lifelog" },
+      "datasource": {
+        "type": "postgres",
+        "uid": "neon-lifelog"
+      },
       "fieldConfig": {
         "defaults": {
-          "color": { "mode": "thresholds" },
+          "color": {
+            "mode": "thresholds"
+          },
           "thresholds": {
             "mode": "absolute",
-            "steps": [{ "color": "orange", "value": null }]
+            "steps": [
+              {
+                "color": "orange",
+                "value": null
+              }
+            ]
           }
         },
         "overrides": []
       },
-      "gridPos": { "h": 4, "w": 6, "x": 18, "y": 0 },
+      "gridPos": {
+        "h": 4,
+        "w": 6,
+        "x": 18,
+        "y": 0
+      },
       "id": 4,
       "options": {
         "colorMode": "value",
         "graphMode": "none",
         "justifyMode": "center",
         "orientation": "auto",
-        "reduceOptions": { "calcs": ["lastNotNull"], "fields": "", "values": false },
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "",
+          "values": false
+        },
         "textMode": "auto"
       },
       "targets": [
         {
-          "datasource": { "type": "postgres", "uid": "neon-lifelog" },
+          "datasource": {
+            "type": "postgres",
+            "uid": "neon-lifelog"
+          },
           "editorMode": "code",
           "format": "table",
           "rawQuery": true,
@@ -149,23 +247,49 @@
       "type": "stat"
     },
     {
-      "datasource": { "type": "postgres", "uid": "neon-lifelog" },
+      "datasource": {
+        "type": "postgres",
+        "uid": "neon-lifelog"
+      },
       "fieldConfig": {
         "defaults": {
-          "color": { "mode": "palette-classic" },
-          "custom": { "axisBorderShow": false, "axisCenteredZero": false, "axisLabel": "张数", "drawStyle": "bars", "fillOpacity": 80, "lineWidth": 1 }
+          "color": {
+            "mode": "palette-classic"
+          },
+          "custom": {
+            "axisBorderShow": false,
+            "axisCenteredZero": false,
+            "axisLabel": "张数",
+            "drawStyle": "bars",
+            "fillOpacity": 80,
+            "lineWidth": 1
+          }
         },
         "overrides": []
       },
-      "gridPos": { "h": 8, "w": 12, "x": 0, "y": 4 },
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 0,
+        "y": 4
+      },
       "id": 5,
       "options": {
-        "legend": { "displayMode": "list", "placement": "bottom", "showLegend": false },
-        "tooltip": { "mode": "single" }
+        "legend": {
+          "displayMode": "list",
+          "placement": "bottom",
+          "showLegend": false
+        },
+        "tooltip": {
+          "mode": "single"
+        }
       },
       "targets": [
         {
-          "datasource": { "type": "postgres", "uid": "neon-lifelog" },
+          "datasource": {
+            "type": "postgres",
+            "uid": "neon-lifelog"
+          },
           "editorMode": "code",
           "format": "time_series",
           "rawQuery": true,
@@ -177,15 +301,27 @@
       "type": "timeseries"
     },
     {
-      "datasource": { "type": "postgres", "uid": "neon-lifelog" },
+      "datasource": {
+        "type": "postgres",
+        "uid": "neon-lifelog"
+      },
       "fieldConfig": {
         "defaults": {
-          "color": { "mode": "palette-classic" },
-          "custom": { "fillOpacity": 80 }
+          "color": {
+            "mode": "palette-classic"
+          },
+          "custom": {
+            "fillOpacity": 80
+          }
         },
         "overrides": []
       },
-      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 4 },
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 12,
+        "y": 4
+      },
       "id": 6,
       "options": {
         "barRadius": 0.1,
@@ -195,7 +331,10 @@
       },
       "targets": [
         {
-          "datasource": { "type": "postgres", "uid": "neon-lifelog" },
+          "datasource": {
+            "type": "postgres",
+            "uid": "neon-lifelog"
+          },
           "editorMode": "code",
           "format": "table",
           "rawQuery": true,
@@ -207,31 +346,160 @@
       "type": "barchart"
     },
     {
-      "datasource": { "type": "postgres", "uid": "neon-lifelog" },
+      "datasource": {
+        "type": "postgres",
+        "uid": "neon-lifelog"
+      },
       "fieldConfig": {
         "defaults": {
-          "custom": { "align": "auto", "cellOptions": { "type": "auto" }, "inspect": true }
+          "custom": {
+            "align": "auto",
+            "cellOptions": {
+              "type": "auto"
+            },
+            "inspect": true
+          }
         },
         "overrides": [
-          { "matcher": { "id": "byName", "options": "日期" }, "properties": [{ "id": "custom.width", "value": 110 }] },
-          { "matcher": { "id": "byName", "options": "评分" }, "properties": [{ "id": "custom.width", "value": 70 }] },
-          { "matcher": { "id": "byName", "options": "专辑" }, "properties": [{ "id": "custom.width", "value": 260 }] }
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "日期"
+            },
+            "properties": [
+              {
+                "id": "custom.width",
+                "value": 110
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "片名"
+            },
+            "properties": [
+              {
+                "id": "custom.width",
+                "value": 200
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "原名"
+            },
+            "properties": [
+              {
+                "id": "custom.width",
+                "value": 220
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "出版年"
+            },
+            "properties": [
+              {
+                "id": "custom.width",
+                "value": 90
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "创作者"
+            },
+            "properties": [
+              {
+                "id": "custom.width",
+                "value": 200
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "平台"
+            },
+            "properties": [
+              {
+                "id": "custom.width",
+                "value": 120
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "评分"
+            },
+            "properties": [
+              {
+                "id": "custom.width",
+                "value": 70
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "短评"
+            },
+            "properties": [
+              {
+                "id": "custom.width",
+                "value": 300
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "豆瓣链接"
+            },
+            "properties": [
+              {
+                "id": "custom.width",
+                "value": 160
+              }
+            ]
+          }
         ]
       },
-      "gridPos": { "h": 14, "w": 24, "x": 0, "y": 12 },
+      "gridPos": {
+        "h": 14,
+        "w": 24,
+        "x": 0,
+        "y": 12
+      },
       "id": 7,
       "options": {
         "cellHeight": "md",
-        "footer": { "countRows": false, "fields": "", "reducer": ["sum"], "show": false },
+        "footer": {
+          "countRows": false,
+          "fields": "",
+          "reducer": [
+            "sum"
+          ],
+          "show": false
+        },
         "showHeader": true
       },
       "targets": [
         {
-          "datasource": { "type": "postgres", "uid": "neon-lifelog" },
+          "datasource": {
+            "type": "postgres",
+            "uid": "neon-lifelog"
+          },
           "editorMode": "code",
           "format": "table",
           "rawQuery": true,
-          "rawSql": "SELECT c.local_date::text AS \"日期\", e.title AS \"专辑\", r.rating AS \"评分\", r.comment AS \"短评\", e.url AS \"豆瓣链接\" FROM media.consume c JOIN core.entity e ON e.id = c.subject_id JOIN media.review r ON r.consume_id = c.id WHERE c.deleted_at IS NULL AND c.medium = 'music' ORDER BY c.local_date DESC, c.id DESC;",
+          "rawSql": "SELECT c.local_date::text AS \"日期\", e.title AS \"片名\", e.original_title AS \"原名\", extract(year from e.release_date)::text AS \"出版年\", e.creator AS \"创作者\", e.platform AS \"平台\", r.rating AS \"评分\", r.comment AS \"短评\", e.url AS \"豆瓣链接\" FROM media.consume c JOIN core.entity e ON e.id = c.subject_id JOIN media.review r ON r.consume_id = c.id WHERE c.deleted_at IS NULL AND c.medium = 'music' ORDER BY c.local_date DESC, c.id DESC;",
           "refId": "A"
         }
       ],
@@ -241,9 +509,19 @@
   ],
   "refresh": "",
   "schemaVersion": 39,
-  "tags": ["lifelog", "media", "douban", "music"],
-  "templating": { "list": [] },
-  "time": { "from": "2019-01-01T00:00:00Z", "to": "now" },
+  "tags": [
+    "lifelog",
+    "media",
+    "douban",
+    "music"
+  ],
+  "templating": {
+    "list": []
+  },
+  "time": {
+    "from": "2019-01-01T00:00:00Z",
+    "to": "now"
+  },
   "timepicker": {},
   "timezone": "Asia/Shanghai",
   "title": "Douban Music",
